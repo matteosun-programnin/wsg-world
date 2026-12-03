@@ -1,6 +1,6 @@
 # What's Good, World.
 
-"wsg world" in EVERY Programming language
+"wsg world" in EVERY Programming language (except HTML as Markup language)
 
 -------------------------------------------------------------------------
 
