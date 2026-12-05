@@ -1,1 +1,0 @@
-print("wsg world")
